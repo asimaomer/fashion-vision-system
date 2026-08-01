@@ -1,0 +1,3 @@
+checkpoint,split,recall@1,recall@5
+checkpoints_20epochs/partB_triplet_best.pth,test,0.8370000123977661,0.9480000138282776
+checkpoints_20epochs/partB_triplet_best.pth,val,0.8309999704360962,0.9459999799728394

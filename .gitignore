@@ -1,0 +1,34 @@
+# --- Dataset (auto-downloaded by torchvision on first run, see src/data.py) ---
+data/
+
+# --- Python virtual environment ---
+.venv/
+venv/
+env/
+
+# --- Python bytecode / cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Test / tooling cache ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Tool-local state (not shared project config) ---
+.claude/
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# NOTE: checkpoints/, checkpoints_20epochs/, checkpoints_50epochs/, and
+# results/ are intentionally tracked, not ignored — the brief's Expected
+# Submission requires trained checkpoints and a results table, and all of
+# them are small (<10MB total).
