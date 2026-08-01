@@ -28,6 +28,10 @@ __pycache__/
 Thumbs.db
 desktop.ini
 
+# --- Internal planning docs (not part of the submission) ---
+design_spec.md
+tech_spec.md
+
 # NOTE: checkpoints/, checkpoints_20epochs/, checkpoints_50epochs/, and
 # results/ are intentionally tracked, not ignored — the brief's Expected
 # Submission requires trained checkpoints and a results table, and all of
