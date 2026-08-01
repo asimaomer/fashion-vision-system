@@ -32,7 +32,21 @@ desktop.ini
 design_spec.md
 tech_spec.md
 
-# NOTE: checkpoints/, checkpoints_20epochs/, checkpoints_50epochs/, and
-# results/ are intentionally tracked, not ignored — the brief's Expected
-# Submission requires trained checkpoints and a results table, and all of
-# them are small (<10MB total).
+# --- Superseded epoch-count runs (only the reported 20-epoch results/checkpoints are kept) ---
+# The 15-epoch run predates the *_20epochs.csv / checkpoints_20epochs/
+# naming convention, so it has no suffix — these are its results and
+# checkpoints:
+checkpoints/
+results/partA_results.csv
+results/partB_results.csv
+results/partC_pruning_results.csv
+results/partC_distill_results.csv
+results/partD_results.csv
+# 50-epoch run (Part A only was ever re-run at 50 epochs):
+checkpoints_50epochs/
+results/*_50epochs.csv
+
+# NOTE: checkpoints_20epochs/ and the results/*_20epochs.csv files ARE
+# intentionally tracked, not ignored — these are the reported results. The
+# brief's Expected Submission requires trained checkpoints and a results
+# table, and they're small (<10MB total).
