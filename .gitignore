@@ -34,6 +34,7 @@ tech_spec.md
 SESSION_LOG.md
 final_project_with_extension.pdf
 plot_training_curves.py
+run_project.py
 
 # --- Superseded epoch-count runs (only the reported 20-epoch results/checkpoints are kept) ---
 # The 15-epoch run predates the *_20epochs.csv / checkpoints_20epochs/
