@@ -18,9 +18,7 @@ FashionMNIST. It covers four connected stages:
   query images are corrupted (noise, blur, erasing, rotation, brightness).
 
 Each stage's checkpoints, results tables, and qualitative figures are
-written to `checkpoints/` and `results/`. See `SESSION_LOG.md` for a full
-record of the real experiments run so far (commands, results, and
-discussion) and `src/README.md` for the shared data/model protocol.
+written to `checkpoints/` and `results/` and `src/README.md` for the shared data/model protocol.
 
 ## Setup
 
