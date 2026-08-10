@@ -28,9 +28,12 @@ __pycache__/
 Thumbs.db
 desktop.ini
 
-# --- Internal planning docs (not part of the submission) ---
+# --- Internal planning docs / notes / assignment brief (not part of the submission) ---
 design_spec.md
 tech_spec.md
+SESSION_LOG.md
+final_project_with_extension.pdf
+plot_training_curves.py
 
 # --- Superseded epoch-count runs (only the reported 20-epoch results/checkpoints are kept) ---
 # The 15-epoch run predates the *_20epochs.csv / checkpoints_20epochs/
