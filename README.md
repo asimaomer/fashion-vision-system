@@ -40,9 +40,7 @@ script runs — no manual download needed.
 ## Run instructions
 
 Run from the project root. `{selected}` is whichever Part A backbone wins
-(`standard` or `separable`) — commands below use `separable` throughout, per
-`SESSION_LOG.md`'s selection.
-
+(`standard` or `separable`) — commands below use `separable` throughout.
 ### Part A — train and compare backbones
 
 ```bash
